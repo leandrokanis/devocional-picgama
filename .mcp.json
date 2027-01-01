@@ -2,9 +2,24 @@
   "mcpServers": {
     "notion": {
       "command": "npx",
-      "args": ["-y", "@notionhq/notion-mcp-server"],
+      "args": [
+        "-y",
+        "@notionhq/notion-mcp-server"
+      ],
       "env": {
         "OPENAPI_MCP_HEADERS": "{\"Authorization\": \"Bearer $NOTION_TOKEN\", \"Notion-Version\": \"2022-06-28\"}"
+      }
+    },
+    "devocional": {
+      "command": "node_modules/.bin/tsx",
+      "args": [
+        "apps/mcp/src/index.ts"
+      ],
+      "env": {
+        "DEVOCIONAL_API_URL": "${DEVOCIONAL_API_URL:-http://localhost:4000}",
+        "DEVOCIONAL_API_TOKEN": "${DEVOCIONAL_API_TOKEN:-}",
+        "DEVOCIONAL_ADMIN_USER": "${DEVOCIONAL_ADMIN_USER:-}",
+        "DEVOCIONAL_ADMIN_PASSWORD": "${DEVOCIONAL_ADMIN_PASSWORD:-}"
       }
     }
   }
