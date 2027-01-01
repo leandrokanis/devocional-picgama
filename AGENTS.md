@@ -5,6 +5,7 @@
 - Monorepo with Turborepo and Yarn Workspaces.
 - `apps/api`: Node.js + TypeScript API.
 - `apps/ui`: React + Vite + Mantine admin panel.
+- `apps/mcp`: MCP server (stdio) that controls the app through the API; registered in `.mcp.json` as `devocional`. See `apps/mcp/README.md`.
 - `packages/shared`: shared TypeScript types.
 
 ## Local Development
